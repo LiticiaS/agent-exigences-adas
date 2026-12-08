@@ -1,0 +1,15 @@
+REQ-001: Le système AEB doit freiner rapidement lorsqu'un obstacle est détecté.
+REQ-002: Le système AEB doit déclencher un freinage d'urgence en moins de 150 ms après la détection d'un piéton à moins de 20 m, pour une vitesse véhicule comprise entre 10 et 60 km/h.
+REQ-003: Le régulateur de vitesse adaptatif doit maintenir une distance de sécurité appropriée avec le véhicule qui précède.
+REQ-004: Le régulateur de vitesse adaptatif doit maintenir un temps inter-véhicules d'au moins 1,8 s avec le véhicule qui précède, pour une vitesse comprise entre 30 et 150 km/h.
+REQ-005: L'alerte de franchissement de ligne doit avertir le conducteur si possible avant le franchissement.
+REQ-006: L'alerte de franchissement de ligne doit émettre un signal sonore et visuel au plus tard 0,5 s avant le franchissement d'une ligne continue, lorsque le clignotant n'est pas activé.
+REQ-007: Le radar avant doit fonctionner correctement dans la plupart des conditions météorologiques.
+REQ-008: Le radar avant doit détecter un véhicule à une distance de 150 m avec une probabilité de détection supérieure à 95 % sous une pluie de 10 mm/h.
+REQ-009: L'interface conducteur doit être intuitive et facile à utiliser.
+REQ-010: Le système de détection d'angle mort doit allumer le témoin du rétroviseur dans un délai de 300 ms lorsqu'un véhicule entre dans la zone d'angle mort définie à 3 m latéralement et 5 m vers l'arrière.
+REQ-011: Le système devrait gérer les situations dangereuses, etc.
+REQ-012: L'aide au stationnement doit signaler les obstacles proches de manière adéquate.
+REQ-013: La caméra frontale doit reconnaître les panneaux de limitation de vitesse avec un taux de reconnaissance d'au moins 98 % de jour et 90 % de nuit.
+REQ-014: Le système doit réagir le plus vite possible en cas de défaillance d'un capteur.
+REQ-015: En cas de défaillance du radar avant, le système ACC doit se désactiver et informer le conducteur par un message sur le tableau de bord dans un délai de 1 s.
